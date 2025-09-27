@@ -40,6 +40,9 @@ public class ShortestPathWithDiagonal {
     public static int findShortestPath(int startX, int startY, int endX, int endY) {
         // Using Chebyshev distance formula for 8-directional movement
         // This gives us the minimum number of moves needed
-        return Math.max(Math.abs(startX-endX), Math.abs(startY-endY));
+        //considering diagonal
+//        return Math.max(Math.abs(startX-endX), Math.abs(startY-endY));
+        //Without diagonal
+        return Math.abs(startX-endX) + Math.abs(startY-endY);
     }
 }
