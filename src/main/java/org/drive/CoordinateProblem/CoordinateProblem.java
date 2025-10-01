@@ -1,4 +1,4 @@
-package org.drive.Coordinate
+package org.drive.CoordinateProblem;
 
 import java.util.*;
 

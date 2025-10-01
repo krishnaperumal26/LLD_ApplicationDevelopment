@@ -1,4 +1,4 @@
-package org.drive.Bus
+package org.drive.BusTicketBooking;
 
 public class Bus {
     private int id;

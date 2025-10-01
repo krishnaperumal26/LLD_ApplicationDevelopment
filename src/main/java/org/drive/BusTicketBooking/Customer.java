@@ -1,4 +1,4 @@
-package org.drive.Bus
+package org.drive.BusTicketBooking
 
 public class Customer {
     private int id;

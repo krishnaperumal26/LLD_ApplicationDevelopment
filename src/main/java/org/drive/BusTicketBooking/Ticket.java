@@ -1,4 +1,4 @@
-package org.drive.Bus
+package org.drive.BusTicketBooking
 
 import java.util.ArrayList;
 import java.util.List;

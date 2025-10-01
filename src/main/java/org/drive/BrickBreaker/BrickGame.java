@@ -1,10 +1,10 @@
-package org.drive.Brick
+package org.drive.BrickBreaker;
 
 import java.util.Scanner;
 
 public class BrickGame {
     public static void main(String[] args) {
-        GameBoard gameBoard = new GameBoard(7, 7);
+        org.drive.Brick.GameBoard gameBoard = new org.drive.Brick.GameBoard(7, 7);
         
         // Place initial bricks
         gameBoard.placeBrick(2, 2, 2);

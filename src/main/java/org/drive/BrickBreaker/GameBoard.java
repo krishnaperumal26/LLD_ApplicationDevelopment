@@ -1,4 +1,4 @@
-package org.drive.Brick
+package org.drive.BrickBreaker;
 
 import java.util.HashMap;
 import java.util.Map;
